@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VYOMA AI — Voice-First Multilingual AI Learning Companion
 
 **Organization:** Agentic Minds  
@@ -138,3 +139,7 @@ cd frontend
 npm test
 npm run build
 ```
+=======
+# VYOMA_AI_Final
+Multilingual Voice-First AI Learning Companion
+>>>>>>> origin/main
